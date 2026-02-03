@@ -1,0 +1,6 @@
+# No external dependencies needed for this project
+# Uses only Python standard library modules:
+# - os (file operations)
+# - re (regular expressions)
+# - datetime (timestamps)
+# - collections (data structures)

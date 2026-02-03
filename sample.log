@@ -1,0 +1,20 @@
+2024-02-03 10:23:45 INFO System startup initiated
+2024-02-03 10:23:46 INFO Loading configuration files
+2024-02-03 10:23:47 INFO CAN bus initialization started
+2024-02-03 10:23:48 WARNING CAN bus response timeout (100ms)
+2024-02-03 10:23:49 INFO Retrying CAN bus connection
+2024-02-03 10:23:50 INFO CAN bus connected successfully
+2024-02-03 10:24:01 INFO IVI system check started
+2024-02-03 10:24:02 ERROR Failed to connect to ECU module (ID: 0x123)
+2024-02-03 10:24:03 WARNING High memory usage detected (85%)
+2024-02-03 10:24:04 INFO Running diagnostic tests
+2024-02-03 10:24:05 INFO Diagnostic test 1/10 completed
+2024-02-03 10:24:06 INFO Diagnostic test 2/10 completed
+2024-02-03 10:24:07 ERROR Timeout waiting for ECU response
+2024-02-03 10:24:08 WARNING Temperature sensor reading out of range
+2024-02-03 10:24:09 INFO Attempting automatic recovery
+2024-02-03 10:24:10 INFO Recovery process initiated
+2024-02-03 10:24:11 INFO All systems nominal
+2024-02-03 10:24:12 INFO Test sequence completed
+2024-02-03 10:24:13 WARNING Low battery voltage detected (11.8V)
+2024-02-03 10:24:14 INFO System health check passed
